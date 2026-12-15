@@ -28,8 +28,6 @@ Options: `--json` for machine-readable output, `--color auto|always|never`, and 
 
 ### Example
 
-`examples/deploy.sh` is a deploy script that uses a few GNU-only options.
-
 ```
 $ gnuless check examples/deploy.sh
 examples/deploy.sh:10:4  df -v
@@ -115,6 +113,7 @@ The measuring script only ever runs the downloaded binary with `--help` or `--ve
 * GNU options that uutils accepts but implements differently are not detected. For example `date --debug` is accepted by the measured binaries, although [uutils issue 7342](https://github.com/uutils/coreutils/issues/7342) says it is not implemented yet.
 * Only the 36 commands listed above are checked, plus `sudo -E` and `sudo --preserve-env` without a list.
 * Options that GNU 9.4 does not print in `--help` are unknown to the tool and skipped.
+* Commands run through `xargs`, `find -exec`, `sh -c` or `env -S` are not followed, so `xargs ln -d` passes unnoticed.
 
 ## License
 
