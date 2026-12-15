@@ -1,0 +1,13 @@
+{
+  "domaine": "terminal",
+  "description": "Finds the flags in your shell scripts that the Rust coreutils and sudo-rs shipped by Ubuntu 26.04/26.10 reject, measured on the real binaries.",
+  "sujets": ["shell", "bash", "coreutils", "uutils", "sudo-rs", "ubuntu", "linter", "cli"],
+  "preuves": [
+    "https://news.ycombinator.com/item?id=49696697",
+    "https://news.ycombinator.com/item?id=50354308",
+    "https://github.com/trifectatechfoundation/sudo-rs/issues/1299",
+    "https://github.com/trifectatechfoundation/sudo-rs/issues/1300",
+    "https://news.ycombinator.com/item?id=50407939",
+    "https://github.com/uutils/coreutils/issues/7342"
+  ]
+}
