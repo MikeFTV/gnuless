@@ -1,0 +1,15 @@
+{
+  "sudo -E": {
+    "reason": "sudo-rs does not support -E (--preserve-env); its README lists it under \"Differences from original sudo\".",
+    "sources": [
+      "https://github.com/trifectatechfoundation/sudo-rs/issues/1299",
+      "https://github.com/trifectatechfoundation/sudo-rs#differences-from-original-sudo"
+    ]
+  },
+  "sudo --preserve-env": {
+    "reason": "sudo-rs does not support --preserve-env without a list (the long form of -E).",
+    "sources": [
+      "https://github.com/trifectatechfoundation/sudo-rs/issues/1299"
+    ]
+  }
+}
