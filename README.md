@@ -22,7 +22,7 @@ pipx install git+https://github.com/MikeFTV/gnuless
 gnuless check script.sh dir/ ...
 ```
 
-Directories are walked for `*.sh`, `*.bash` and files with a shell shebang. The exit code is 1 when something is found, 0 when the scripts are clean, 2 for a usage error such as a missing path.
+Directories are walked for `*.sh`, `*.bash` and files with a shell shebang. The exit code is 1 when something is found, 0 when the scripts are clean, 2 for a usage error such as a missing or unreadable path. A missing path wins over findings: the exit code is 2 even when other files have problems.
 
 Options: `--json` for machine-readable output, `--color auto|always|never`, and `--table NAME` to pick a measured table by uutils version (`0.10.0`), by Ubuntu release (`26.04`, the default, or `26.10`) or by path to a JSON file. `gnuless tables` lists the bundled ones.
 

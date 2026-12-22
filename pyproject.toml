@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gnuless"
-version = "0.1.0"
+version = "0.1.1"
 description = "Find the shell script options that uutils coreutils and sudo-rs reject, measured on the real binaries."
 readme = "README.md"
 requires-python = ">=3.9"

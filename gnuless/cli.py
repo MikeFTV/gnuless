@@ -131,6 +131,6 @@ def main(argv=None):
         on = args.color == "always" or (
             args.color == "auto" and sys.stdout.isatty() and "NO_COLOR" not in os.environ)
         print(render(findings, len(files), table, Painter(on)))
-    if findings:
-        return 1
-    return 2 if missing else 0
+    if missing:
+        return 2
+    return 1 if findings else 0

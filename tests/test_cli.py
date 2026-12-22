@@ -112,3 +112,9 @@ def test_bundled_tables_are_well_formed():
 def test_load_error_type():
     with pytest.raises(TableError):
         load("nope")
+
+
+def test_missing_path_beats_findings(capsys):
+    deploy = Path(__file__).resolve().parent.parent / "examples" / "deploy.sh"
+    assert main(["check", str(deploy), "/nope.sh"]) == 2
+    assert "/nope.sh" in capsys.readouterr().err
